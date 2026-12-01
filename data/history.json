@@ -5132,8 +5132,10 @@
  {
   "date": "2026-12-01",
   "source": "證交所／期交所官方資料，匯率與美股為 Yahoo Finance（GitHub Actions 自動抓取）",
-  "fetchedAt": "2026-12-01T16:01:52+08:00",
-  "missing": [],
+  "fetchedAt": "2026-12-01T17:02:11+08:00",
+  "missing": [
+   "FINI"
+  ],
   "quotes": {
    "DXY": {
     "last": 104.412,
@@ -5178,13 +5180,6 @@
     "last": 4.923,
     "chg": -0.013,
     "pct": -0.26
-   },
-   "FINI": {
-    "last": 16.98,
-    "chg": -325.89,
-    "pct": -95.05,
-    "gross": 7889.26,
-    "ratio": 0.22
    },
    "FOI": {
     "last": -110584.0,
