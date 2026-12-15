@@ -6217,7 +6217,7 @@
  {
   "date": "2026-12-15",
   "source": "證交所／期交所官方資料，匯率與美股為 Yahoo Finance（GitHub Actions 自動抓取）",
-  "fetchedAt": "2026-12-15T16:01:39+08:00",
+  "fetchedAt": "2026-12-15T17:02:27+08:00",
   "missing": [],
   "quotes": {
    "DXY": {
