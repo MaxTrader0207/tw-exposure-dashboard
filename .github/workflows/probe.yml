@@ -1,6 +1,9 @@
 name: 診斷資料來源
 on:
   workflow_dispatch:
+# 只給唯讀權限：這個 workflow 不需要寫入 repo
+permissions:
+  contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
